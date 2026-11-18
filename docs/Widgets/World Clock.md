@@ -1,3 +1,16 @@
+## 1.14.0 - November 18, 2026
+
+### Added
+- Two new clock layouts, Flip and LED, join Analog and Digital. Flip shows the time on split-flap cards that flip over when a digit changes, and LED shows it in seven-segment digits.
+
+### Changed
+- Clocks are now added by searching for a city instead of picking a time zone from a list, and the city's name becomes the clock's title.
+- Cities are listed under their name in your language, and can also be found by their name in other languages, such as München or Mailand. Accents don't need to be typed.
+- Portuguese texts now use European Portuguese.
+
+### Fixed
+- For an hour around your own switch to or from daylight saving time, clocks no longer show a time or a time difference that is an hour off.
+
 ## 1.13.0 - September 10, 2026
 
 ### Added
