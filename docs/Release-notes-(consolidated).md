@@ -1,3 +1,18 @@
+## [Inbox](./Widgets/Inbox.md) 1.32.0 - November 23, 2026
+
+### Added
+- Emails can now be pinned and unpinned from the inbox list, the context menu, the hover card and the email's details. Pinned emails show a pin and stay at the top of the inbox.
+- Pins are shared with Outlook: an email pinned in Outlook shows as pinned in the widget, and the other way round.
+- A Copilot button in the widget header asks Copilot about the emails in the selected tab, with prompts to summarize the inbox, find emails to answer and find deadlines.
+
+### Changed
+- Copilot prompts in the widget settings now each apply to a single email or to the whole inbox, and are grouped that way.
+- The Portuguese translations now use European Portuguese.
+- With Focused Inbox on, the tab that isn't shown no longer reloads its emails every minute; they load when the tab is opened. The inbox also stops refreshing while the page isn't on screen and catches up when it is back.
+
+### Fixed
+- The Copilot chat no longer sometimes fails to send its opening prompt.
+
 ## [World Clock](./Widgets/World Clock.md) 1.14.0 - November 18, 2026
 
 ### Added
