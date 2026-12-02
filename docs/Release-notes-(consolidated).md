@@ -1,3 +1,17 @@
+## [Platform](./Platform.md) 1.163.0 - December 02, 2026
+
+### Added
+- A widget without a header bar can now be moved by dragging its top edge.
+- The admin settings dialog now has a close button.
+
+### Changed
+- Widget state screens, such as deleted, no access and incomplete configuration, now have a clearer layout with a title and a larger icon.
+
+### Fixed
+- A widget whose type was removed from the catalog now shows as deleted, with an option to remove it, instead of an empty card.
+- Renaming a widget variant no longer reloads every widget of that variant on the page.
+- Widgets no longer briefly lose their header tabs while they reload.
+
 ## [Inbox](./Widgets/Inbox.md) 1.32.0 - November 23, 2026
 
 ### Added
