@@ -1,3 +1,7 @@
+## [Polls](./Widgets/Polls.md) 0.1.0 - December 02, 2026
+
+
+
 ## [Platform](./Platform.md) 1.163.0 - December 02, 2026
 
 ### Added
