@@ -1,3 +1,7 @@
+## [Photo Gallery](./Widgets/Photo Gallery.md) 0.1.0 - December 03, 2026
+
+
+
 ## [Polls](./Widgets/Polls.md) 1.0.0 - December 02, 2026
 
 Initial release 🚀
