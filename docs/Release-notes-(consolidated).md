@@ -1,3 +1,8 @@
+## [Power BI](./Widgets/Power BI.md) 1.89.0 - December 07, 2026
+
+### Changed
+- The widget's settings now use Bloom Intranet's new settings layout, and changing the board's theme updates the widget without reloading it.
+
 ## [Banner](./Widgets/Banner.md) 1.21.0 - December 07, 2026
 
 ### Changed
