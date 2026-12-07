@@ -1,3 +1,8 @@
+## [News](./Widgets/News.md) 1.64.0 - December 07, 2026
+
+### Changed
+- The widget's settings now use Bloom Intranet's new settings layout, and changing the board's theme updates the widget without reloading it.
+
 ## [Marketplace](./Widgets/Marketplace.md) 1.9.0 - December 07, 2026
 
 ### Changed
