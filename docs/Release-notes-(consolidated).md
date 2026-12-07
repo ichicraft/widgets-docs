@@ -1,3 +1,9 @@
+## [Approvals](./Widgets/Approvals.md) 1.4.0 - December 07, 2026
+
+### Changed
+- The widget's settings now use Bloom Intranet's new settings layout, and changing the board's theme updates the widget without reloading it.
+- The Portuguese translations now use European Portuguese.
+
 ## [Apps](./Widgets/Apps.md) 1.67.0 - December 07, 2026
 
 ### Changed
