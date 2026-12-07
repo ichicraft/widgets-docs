@@ -1,3 +1,14 @@
+## [Apps](./Widgets/Apps.md) 1.67.0 - December 07, 2026
+
+### Changed
+- The widget's settings now use Bloom Intranet's new settings layout, and changing the board's theme updates the widget without reloading it.
+- In the settings, the search box now stays in view while you scroll the app lists.
+- The carousel has a refreshed look.
+- The Portuguese translations now use European Portuguese.
+
+### Fixed
+- The contact link in the migration dialog shows again.
+
 ## [Photo Gallery](./Widgets/Photo Gallery.md) 1.0.0 - December 03, 2026
 
 Initial release 🚀
