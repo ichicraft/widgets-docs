@@ -1,3 +1,9 @@
+## [Tasks](./Widgets/Tasks.md) 1.27.0 - December 07, 2026
+
+### Changed
+- The widget's settings now use Bloom Intranet's new settings layout, and changing the board's theme updates the widget without reloading it.
+- The Portuguese translations now use European Portuguese.
+
 ## [People Search](./Widgets/People Search.md) 1.27.0 - December 07, 2026
 
 ### Changed
