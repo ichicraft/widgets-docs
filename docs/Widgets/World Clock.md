@@ -1,3 +1,8 @@
+## 1.15.0 - December 07, 2026
+
+### Changed
+- The widget's settings now use Bloom Intranet's new settings layout, and changing the board's theme updates the widget without reloading it.
+
 ## 1.14.0 - November 18, 2026
 
 ### Added

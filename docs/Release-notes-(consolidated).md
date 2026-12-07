@@ -1,3 +1,8 @@
+## [World Clock](./Widgets/World Clock.md) 1.15.0 - December 07, 2026
+
+### Changed
+- The widget's settings now use Bloom Intranet's new settings layout, and changing the board's theme updates the widget without reloading it.
+
 ## [Events](./Widgets/Events.md) 1.35.0 - December 07, 2026
 
 ### Changed
