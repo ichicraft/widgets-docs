@@ -1,3 +1,9 @@
+## [Web Part Container](./Widgets/Web Part Container.md) 1.9.0 - December 07, 2026
+
+### Changed
+- The widget's settings now use Bloom Intranet's new settings layout, and changing the board's theme updates the widget without reloading it.
+- The Portuguese translations now use European Portuguese.
+
 ## [Embed](./Widgets/Embed.md) 1.17.0 - December 07, 2026
 
 ### Changed
