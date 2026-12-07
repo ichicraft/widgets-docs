@@ -1,3 +1,11 @@
+## 1.19.0 - December 07, 2026
+
+### Changed
+- Followed sites are now managed from a Manage followed sites button in the widget header, which opens a panel instead of the settings.
+- Changing the board's theme now updates the widget without reloading it.
+- The carousel has a refreshed look.
+- The Portuguese translations now use European Portuguese.
+
 ## 1.18.0 - September 10, 2026
 
 ### Added
