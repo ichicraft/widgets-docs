@@ -1,3 +1,8 @@
+## [Calendar](./Widgets/Calendar.md) 1.25.0 - December 07, 2026
+
+### Changed
+- The widget's settings now use Bloom Intranet's new settings layout, and changing the board's theme updates the widget without reloading it.
+
 ## [Followed Sites](./Widgets/Followed Sites.md) 1.19.0 - December 07, 2026
 
 ### Changed
