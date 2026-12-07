@@ -1,3 +1,11 @@
+## 1.12.0 - December 07, 2026
+
+### Changed
+- The widget's settings now use Bloom Intranet's new settings layout, and changing the board's theme updates the widget without reloading it.
+
+### Fixed
+- The Copilot chat no longer stays on its loading placeholder for about 20 seconds after signing you in.
+
 ## 1.11.0 - October 29, 2026
 
 ### Changed
