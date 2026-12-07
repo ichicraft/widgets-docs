@@ -1,3 +1,10 @@
+## [Sticky Notes](./Widgets/Sticky Notes.md) 1.16.0 - December 07, 2026
+
+### Changed
+- The widget's settings now use Bloom Intranet's new settings layout, and changing the board's theme updates the widget without reloading it.
+- The carousel has a refreshed look.
+- The Portuguese translations now use European Portuguese.
+
 ## [World Clock](./Widgets/World Clock.md) 1.15.0 - December 07, 2026
 
 ### Changed
