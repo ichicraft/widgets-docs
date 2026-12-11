@@ -1,3 +1,8 @@
+## 1.28.0 - December 11, 2026
+
+### Fixed
+- Changing an account filter's property or operator in the People Search admin settings is now saved; it was previously lost when saving.
+
 ## 1.27.0 - December 07, 2026
 
 ### Changed
