@@ -1,3 +1,12 @@
+## 1.20.0 - December 11, 2026
+
+### Changed
+- The widget's settings now use Bloom Intranet's new settings layout, and changing the board's theme updates the widget without reloading it.
+- The Portuguese translations now use European Portuguese.
+
+### Fixed
+- The links in the info tips of a search scope's Connection ID, Query template and Refinement filters settings now open their page instead of showing as plain text.
+
 ## 1.19.0 - September 29, 2026
 
 ### Fixed
