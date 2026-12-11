@@ -1,3 +1,9 @@
+## 1.28.0 - December 11, 2026
+
+### Fixed
+- Changing the Planner assignment filter in the Tasks settings is now saved; it previously kept returning to "Assigned to me".
+- Changing the due date filter for Planner or To Do in the Tasks settings is now saved; it previously kept returning to "No filter".
+
 ## 1.27.0 - December 07, 2026
 
 ### Changed
