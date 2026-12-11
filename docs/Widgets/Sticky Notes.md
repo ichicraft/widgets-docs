@@ -1,3 +1,8 @@
+## 1.17.0 - December 11, 2026
+
+### Fixed
+- Changing the note color in the Sticky Notes settings on a shared board is now saved; it was previously lost when saving.
+
 ## 1.16.0 - December 07, 2026
 
 ### Changed

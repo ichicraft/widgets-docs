@@ -1,3 +1,8 @@
+## [Sticky Notes](./Widgets/Sticky Notes.md) 1.17.0 - December 11, 2026
+
+### Fixed
+- Changing the note color in the Sticky Notes settings on a shared board is now saved; it was previously lost when saving.
+
 ## [People Search](./Widgets/People Search.md) 1.28.0 - December 11, 2026
 
 ### Fixed
